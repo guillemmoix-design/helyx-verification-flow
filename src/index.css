@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+:root {
+  /* Background */
+  --bg-primary: #0c3035;
+  --bg-background: #ffffff;
+  --bg-illustration: #14e5c5;
+  --bg-camera-overlay: #0c3035;
+  --bg-feedback-error: #fdced8;
+  --bg-feedback-success: #bef6d2;
+  --bg-brand-highlight: #d4faed;
+  --bg-secondary: #f2f2f3;
+
+  /* Content */
+  --content-on-background: #0c3035;
+  --content-on-background-secondary: #6b7672;
+  --content-on-background-tertiary: #085559;
+  --content-on-primary: #ffffff;
+  --content-on-camera-overlay: #ffffff;
+  --content-on-feedback-error: #920725;
+  --content-on-feedback-success: #0a722e;
+  --content-default: #212121;
+
+  /* Border */
+  --border-outline: #6b7672;
+
+  /* Gray palette */
+  --gray-50: #f9fbfa;
+  --gray-100: #f1f4f3;
+  --gray-300: #d6e0dd;
+  --gray-400: #b3c2bd;
+  --gray-700: #394542;
+  --gray-800: #2a3734;
+
+  /* Core */
+  --core-black: #121212;
+  --core-white: #ffffff;
+
+  /* Spacing */
+  --spacing-none: 0px;
+  --spacing-2xs: 4px;
+  --spacing-xs: 8px;
+  --spacing-s: 12px;
+  --spacing-m: 16px;
+  --spacing-xl: 24px;
+  --spacing-2xl: 32px;
+  --spacing-3xl: 48px;
+  --spacing-4xl: 72px;
+  --spacing-5xl: 96px;
+
+  /* Corner Radius */
+  --radius-none: 0px;
+  --radius-m: 8px;
+  --radius-l: 16px;
+  --radius-xl: 24px;
+
+  /* Layout */
+  --layout-margin: 16px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--content-on-background);
+  background: var(--bg-secondary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
